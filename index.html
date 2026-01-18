@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 2 Years 💗</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body, html { margin:0; padding:0; font-family:'Poppins', sans-serif; scroll-behavior: smooth; }
+header, section { min-height:100vh; display:flex; justify-content:center; align-items:center; flex-direction:column; text-align:center; position:relative; padding:20px; background-size:contain; background-position:center; background-repeat:no-repeat; color:#fff; }
+.navbar { position:fixed; top:0; width:100%; display:flex; justify-content:center; gap:15px; background:rgba(0,0,0,0.3); padding:10px 0; z-index:100; }
+.navbar a { color:#fff; text-decoration:none; font-weight:600; transition:0.3s; }
+.navbar a:hover { color:#ff2d95; }
+h1 { font-size:3rem; text-shadow:2px 2px 10px rgba(0,0,0,0.7); }
+h2 { font-size:1.5rem; margin-top:10px; text-shadow:2px 2px 10px rgba(0,0,0,0.7); }
+.message { max-width:700px; font-size:1.2rem; line-height:1.6; margin-top:20px; background:rgba(0,0,0,0.4); padding:15px; border-radius:10px; }
+.heart { font-size:4rem; color:#ff2d95; animation:heartbeat 1s infinite; margin:20px 0; }
+.confetti { position:absolute; width:100%; height:100%; top:0; left:0; pointer-events:none; overflow:hidden; }
+.countdown { font-size:2rem; margin-top:20px; color:#fff; text-shadow:2px 2px 10px rgba(0,0,0,0.7); }
+.audio-btn { position:fixed; bottom:20px; right:20px; background:#ff2d95; color:#fff; border:none; padding:10px 15px; border-radius:50px; cursor:pointer; z-index:100; }
+.flirty-message { font-size:1.2rem; margin:10px 0; background:rgba(255,45,149,0.3); padding:10px; border-radius:10px; }
+@keyframes heartbeat { 0%,100%{transform:scale(1);}50%{transform:scale(1.3);} }
+@keyframes fadeIn {0%{opacity:0; transform:translateY(20px);}100%{opacity:1; transform:translateY(0);}}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+<a href="#home">Home</a>
+<a href="#story">Our Story</a>
+<a href="#messages">Love Messages</a>
+<a href="#countdown">Time Together</a>
+<a href="#flirty">Flirty Messages</a>
+<a href="#dreams">Dreams</a>
+<a href="#fun">Fun</a>
+<a href="#music">Music</a>
+<a href="#thankyou">Thank You</a>
+</div>
+
+<!-- Page 1: Home -->
+<header id="home" style="background:url('https://www.pngarts.com/files/12/Vector-Anime-Couple-PNG-High-Quality-Image.png') center/contain no-repeat;">
+<h1>Happy 2 Years 💗</h1>
+<h2>Jaanu, Laiba 🥹</h2>
+<div class="heart">💖</div>
+<div class="confetti"></div>
+</header>
+
+<!-- Page 2: Our Story -->
+<section id="story" style="background:url('https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTA2L3Jhd3BpeGVsX29mZmljZV8zM19oYXBweV9jb3VwbGVfaW5fd2VkZGluZ19pc29sYXRlX3doaXRlX2JhY2tncl8yZGQxZmMxMy03ZTA2LTRkYzAtODllMi0yNzExMmIzNGJiNTAucG5n.png') center/contain no-repeat;">
+<h1>Our Story</h1>
+<div class="message">First meeting, first date, and countless memories 🥹💗 Every moment with you is magic 🫶🏻</div>
+</section>
+
+<!-- Page 3: Love Messages -->
+<section id="messages" style="background:url('https://www.pngarts.com/files/12/Love-Anime-Couple-PNG-Image.png') center/contain no-repeat;">
+<h1>Love Messages</h1>
+<div class="message">Every smile, laugh, and little moment with you makes me fall deeper in love 🫶🏻 You are my soulmate, my best friend, my forever, and my greatest blessing 💗<br>Thank you for your love, care, patience, and being exactly who you are 🥹<br>I promise to keep choosing you every day, through all highs and lows 💗♾️<br>Here’s to many more years, my love, creating memories, sharing dreams, staying side by side forever 💗💋</div>
+</section>
+
+<!-- Page 4: Time Together -->
+<section id="countdown" style="background:url('https://www.pngarts.com/files/12/Manga-Anime-Couple-PNG-Image-Background.png') center/contain no-repeat;">
+<h1>Total Time Together</h1>
+<div class="countdown" id="timer">Loading...</div>
+</section>
+
+<!-- Page 5: Flirty Messages -->
+<section id="flirty" style="background:#ffe6f0; color:#000;">
+<h1>Flirty Messages</h1>
+<div class="flirty-message">You make my heart skip a beat 💗😩</div>
+<div class="flirty-message">Every glance from you drives me crazy 😘🫶🏻</div>
+<div class="flirty-message">Forever yours, my cute Laiba 💋💗</div>
+</section>
+
+<!-- Page 6: Dreams -->
+<section id="dreams" style="background:url('https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTA2L3Jhd3BpeGVsX29mZmljZV8zMl9pbGx1c3RyYXRpb25fYW5pbWUtc3R5bGVfYV9jb3VwbGVfbWFuX193b21hbl9hOTlkODc5MS0wY2ZiLTQ0OWMtODA0OC1iNzU0NGIxYzA2M2VfMS5wbmc.png') center/contain no-repeat;">
+<h1>Our Dreams</h1>
+<div class="message">Travel the world together, laugh endlessly, and make every day unforgettable 💗🥹</div>
+</section>
+
+<!-- Page 7: Interactive Fun -->
+<section id="fun" style="background:#ffd6e8; color:#000;">
+<h1>Interactive Fun</h1>
+<p>Click the hearts and watch the magic happen 💗✨</p>
+<div class="confetti"></div>
+</section>
+
+<!-- Page 8: Love & Memories -->
+<section id="music" style="background:#fce4f0; color:#000; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:50px; position:relative;">
+  <h1>Our Love & Memories 💗🥹</h1>
+  
+  <!-- Floating hearts animation -->
+  <div class="confetti"></div>
+  
+  <!-- Romantic message -->
+  <div class="message" style="background:rgba(255,45,149,0.3); padding:20px; border-radius:15px; max-width:600px; font-size:1.2rem; margin-top:30px;">
+    Jaanu, every moment with you for 2 years has been pure magic 🥹💗  
+    Every smile, laugh, and hug reminds me how lucky I am to have you 🫶🏻  
+    Forever yours, my cute Laiba 💋💗
+  </div>
+  
+  <!-- Love timer -->
+  <div class="countdown" id="timer" style="font-size:2rem; margin-top:30px; color:#ff2d95; text-shadow:2px 2px 10px rgba(0,0,0,0.7);">
+    <!-- Counter will appear here -->
+  </div>
+  
+  <!-- Hidden audio background (optional) -->
+  <audio id="bgMusic" autoplay loop style="display:none;">
+    <source src="love-song.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</section>
+
+<script>
+// Confetti hearts
+const confettiContainer = document.querySelectorAll('.confetti');
+function createConfetti(){
+  confettiContainer.forEach(container=>{
+    const confetti = document.createElement('div');
+    confetti.textContent='💗';
+    confetti.style.position='absolute';
+    confetti.style.left=Math.random()*window.innerWidth+'px';
+    confetti.style.top='-50px';
+    confetti.style.fontSize=Math.random()*24+16+'px';
+    confetti.style.opacity=Math.random();
+    confetti.style.animation=`fall ${3+Math.random()*3}s linear forwards`;
+    container.appendChild(confetti);
+    setTimeout(()=>{confetti.remove();},6000);
+  });
+}
+setInterval(createConfetti,200);
+const style=document.createElement('style');
+style.innerHTML=`@keyframes fall{to{transform:translateY(100vh) rotate(360deg);opacity:0;}}`;
+document.head.appendChild(style);
+
+// Love timer (Total time together)
+const startDate = new Date("2024-01-18T00:00:00").getTime();
+const timer = document.getElementById('timer');
+setInterval(()=>{
+  const now = new Date().getTime();
+  let diff = now - startDate;
+  const days = Math.floor(diff/(1000*60*60*24));
+  const hours = Math.floor((diff % (1000*60*60*24))/(1000*60*60));
+  const minutes = Math.floor((diff % (1000*60*60))/(1000*60));
+  const seconds = Math.floor((diff % (1000*60))/1000);
+  timer.innerHTML = `Together for ${days}d ${hours}h ${minutes}m ${seconds}s 💗`;
+},1000);
+</script>
+
+<!-- Page 9: Thank You -->
+<section id="thankyou" style="background:#ffdef8; color:#000;">
+<h1>Forever Yours 💗</h1>
+<p>Thank you for being the most amazing part of my life 🥹💗</p>
+<div class="heart">💖</div>
+</section>
+<!-- Page 10: Future Dreams 💫 -->
+<section id="future-dreams" style="background:#cce7ff url('anime-clouds.png') no-repeat center/cover; color:#000; min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:50px; position:relative;">
+  <h1>Future Dreams 💫</h1>
+  <div class="message" style="background:rgba(255,255,255,0.3); padding:20px; border-radius:15px; max-width:600px; font-size:1.3rem; margin-top:30px;">
+    Jaanu, I dream of a future with you where every moment is filled with love 🥹💗<br>
+    Waking up next to you, sharing laughter, hugs, and endless adventures 🫶🏻💋<br>
+    Together we will create our forever, hand in hand, heart to heart 💖
+  </div>
+  <div class="confetti"></div>
+</section>
+
+<!-- Page 11: Personal Promise 💍 -->
+<section id="personal-promise" style="background:#1a1a2e url('anime-night-sky.png') no-repeat center/cover; color:#fff; min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:50px; position:relative;">
+  <h1>My Promise 💍</h1>
+  <div class="message" style="background:rgba(255,45,149,0.3); padding:20px; border-radius:15px; max-width:600px; font-size:1.3rem; margin-top:30px;">
+    I promise to always love you, respect you, and keep you happy 💗<br>
+    Through every joy, every challenge, I will be by your side 🫶🏻💋<br>
+    Forever yours, my beautiful Laiba 💖
+  </div>
+  <div class="confetti"></div>
+</section>
+
+<!-- Page 12: Final Love 💖 -->
+<section id="final-love" style="background:#ffe6f0; color:#000; min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:50px; position:relative;">
+
+  <h1>Forever Us 💗🥹</h1>
+
+  <!-- Working anime couple kiss PNG -->
+  <img src="https://www.kindpng.com/picc/m/278-2789702_anime-couple-kiss-png-vector-freeuse-library-short.png"
+       alt="Romantic Anime Couple Kiss"
+       style="max-width:80%; border-radius:15px; margin-top:30px; box-shadow:0 10px 30px rgba(0,0,0,0.5);">
+
+  <!-- Final romantic line -->
+  <div class="message" style="background:rgba(255,45,149,0.3); padding:20px; border-radius:15px; max-width:600px; font-size:1.3rem; margin-top:30px;">
+    I love you so much 🥹💗 Forever yours, my cute Laiba 💋
+  </div>
+
+  <!-- Floating hearts animation -->
+  <div class="confetti"></div>
+
+</section>
+
+<script>
+// Floating hearts/confetti animation
+const confettiContainer = document.querySelectorAll('.confetti');
+function createConfetti(){
+  confettiContainer.forEach(container=>{
+    const conf = document.createElement('div');
+    conf.textContent='💗';
+    conf.style.position='absolute';
+    conf.style.left = Math.random()*window.innerWidth + 'px';
+    conf.style.top = '-50px';
+    conf.style.fontSize = Math.random()*24 + 16 + 'px';
+    conf.style.opacity = Math.random();
+    conf.style.animation = `fall ${3 + Math.random()*3}s linear forwards`;
+    container.appendChild(conf);
+    setTimeout(()=>{conf.remove();}, 6000);
+  });
+}
+setInterval(createConfetti, 200);
+
+const styleElem = document.createElement('style');
+styleElem.innerHTML = `
+@keyframes fall {
+  to { transform: translateY(100vh) rotate(360deg); opacity:0; }
+}`;
+document.head.appendChild(styleElem);
+</script>
+
+<script>
+// Floating hearts/confetti animation
+const confettiContainer = document.querySelectorAll('.confetti');
+function createConfetti(){
+  confettiContainer.forEach(container=>{
+    const confetti = document.createElement('div');
+    confetti.textContent='💗';
+    confetti.style.position='absolute';
+    confetti.style.left=Math.random()*window.innerWidth+'px';
+    confetti.style.top='-50px';
+    confetti.style.fontSize=Math.random()*24+16+'px';
+    confetti.style.opacity=Math.random();
+    confetti.style.animation=`fall ${3+Math.random()*3}s linear forwards`;
+    container.appendChild(confetti);
+    setTimeout(()=>{confetti.remove();},6000);
+  });
+}
+setInterval(createConfetti,200);
+
+const style=document.createElement('style');
+style.innerHTML=`@keyframes fall{to{transform:translateY(100vh) rotate(360deg);opacity:0;}}`;
+document.head.appendChild(style);
+</script>
+
+<script>
+// Floating hearts/confetti animation
+const confettiContainer = document.querySelectorAll('.confetti');
+function createConfetti(){
+  confettiContainer.forEach(container=>{
+    const confetti = document.createElement('div');
+    confetti.textContent='💗';
+    confetti.style.position='absolute';
+    confetti.style.left=Math.random()*window.innerWidth+'px';
+    confetti.style.top='-50px';
+    confetti.style.fontSize=Math.random()*24+16+'px';
+    confetti.style.opacity=Math.random();
+    confetti.style.animation=`fall ${3+Math.random()*3}s linear forwards`;
+    container.appendChild(confetti);
+    setTimeout(()=>{confetti.remove();},6000);
+  });
+}
+setInterval(createConfetti,200);
+
+const style=document.createElement('style');
+style.innerHTML=`@keyframes fall{to{transform:translateY(100vh) rotate(360deg);opacity:0;}}`;
+document.head.appendChild(style);
+</script>
+</section>
+
+<script>
+// Floating hearts/confetti animation
+const confettiContainer = document.querySelectorAll('.confetti');
+function createConfetti(){
+  confettiContainer.forEach(container=>{
+    const confetti = document.createElement('div');
+    confetti.textContent='💗';
+    confetti.style.position='absolute';
+    confetti.style.left=Math.random()*window.innerWidth+'px';
+    confetti.style.top='-50px';
+    confetti.style.fontSize=Math.random()*24+16+'px';
+    confetti.style.opacity=Math.random();
+    confetti.style.animation=`fall ${3+Math.random()*3}s linear forwards`;
+    container.appendChild(confetti);
+    setTimeout(()=>{confetti.remove();},6000);
+  });
+}
+setInterval(createConfetti,200);
+const style=document.createElement('style');
+style.innerHTML=`@keyframes fall{to{transform:translateY(100vh) rotate(360deg);opacity:0;}}`;
+document.head.appendChild(style);
+</script>
+
+<!-- Audio Toggle Button -->
+<button class="audio-btn" onclick="toggleAudio()">🎵</button>
+
+<script>
+// Total Time Together (since 2024-01-18)
+const startDate = new Date("2024-01-18T00:00:00").getTime();
+const timer = document.getElementById('timer');
+setInterval(()=>{
+  const now = new Date().getTime();
+  let diff = now - startDate;
+  const days = Math.floor(diff/(1000*60*60*24));
+  const hours = Math.floor((diff % (1000*60*60*24))/(1000*60*60));
+  const minutes = Math.floor((diff % (1000*60*60))/(1000*60));
+  const seconds = Math.floor((diff % (1000*60))/1000);
+  timer.innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+},1000);
+
+// Confetti
+const confettiContainer = document.querySelectorAll('.confetti');
+function createConfetti(){
+  confettiContainer.forEach(container=>{
+    const confetti = document.createElement('div');
+    confetti.textContent='💗';
+    confetti.style.position='absolute';
+    confetti.style.left=Math.random()*window.innerWidth+'px';
+    confetti.style.top='-50px';
+    confetti.style.fontSize=Math.random()*24+16+'px';
+    confetti.style.opacity=Math.random();
+    confetti.style.animation=`fall ${3+Math.random()*3}s linear forwards`;
+    container.appendChild(confetti);
+    setTimeout(()=>{confetti.remove();},6000);
+  });
+}
+setInterval(createConfetti,200);
+const style=document.createElement('style');
+style.innerHTML=`@keyframes fall{to{transform:translateY(100vh) rotate(360deg);opacity:0;}}`;
+document.head.appendChild(style);
+
+// Audio Toggle
+function toggleAudio(){
+  const music=document.getElementById('bgMusic');
+  if(music.paused){ music.play(); }
+  else { music.pause(); }
+}
+</script>
+
+</body>
+</html>
